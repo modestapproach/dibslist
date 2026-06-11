@@ -91,6 +91,21 @@ li {
   margin: 14px 0 18px;
 }
 
+.counter {
+  margin: 18px 0;
+  padding: 10px 14px;
+  border: 1px solid var(--rule);
+  background: #ffffff;
+  font-size: 16px;
+}
+
+.counter-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
 .pitch {
   border-left: 3px solid var(--accent);
   padding: 6px 12px;

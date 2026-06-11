@@ -1,3 +1,5 @@
+import LandfillCounter from "./LandfillCounter";
+
 const FORM_URL = "https://forms.gle/89Gd8xpGdkywUtWH9";
 
 export default function Home() {
@@ -13,6 +15,8 @@ export default function Home() {
       <p className="lede">
         Before you buy new, check if someone nearby already has it.
       </p>
+
+      <LandfillCounter />
 
       <div className="pitch">
         What if checkout knew whether the item already exists nearby?
