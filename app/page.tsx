@@ -21,15 +21,22 @@ export default function Home() {
 
       <p>
         Most of what we buy already exists within a mile of us. Dibslist turns
-        purchase receipts into a private inventory of what people own, then
-        quietly checks — at checkout — whether someone in your neighborhood
-        already has one and isn&rsquo;t using it.
+        purchase receipts &mdash; and the lists you already keep, like your
+        Goodreads shelves &mdash; into a private inventory of what people own,
+        then quietly checks &mdash; at checkout &mdash; whether someone in your
+        neighborhood already has one and isn&rsquo;t using it.
       </p>
 
       <h2>how it works</h2>
       <ul>
         <li>upload your Amazon receipts by connecting our app to your email</li>
-        <li>your receipts become a private catalog of what you own</li>
+        <li>
+          import your Goodreads shelves to add the books you already own and
+          have read
+        </li>
+        <li>
+          your receipts and shelves become a private catalog of what you own
+        </li>
         <li>
           the dibslist extension checks, while you shop, whether anyone in your
           neighborhood already owns that item and isn&rsquo;t using it
